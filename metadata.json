@@ -1,0 +1,6 @@
+{
+  "name": "FoodGuard AI – AI Food Ingredient Risk Checker",
+  "description": "AI-powered food product ingredient label analyzer using OCR, RAG knowledge retrieval, and allergen risk classification.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
